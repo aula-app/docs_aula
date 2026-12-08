@@ -1,4 +1,4 @@
-# aula über IServ/Eduplaces nutzen
+# Single Sign On mit Eduplaces
 
 ## Was ist Eduplaces und was hat es mit aula zu tun?
 Eduplaces ist eine Plattform, über die IServ-Schulen zusätzliche Anwendungen (Apps) nutzen können. Dazu gehört auch aula. Das ermöglicht Nutzerinnen und Nutzern von Schulen, die bereits IServ nutzen, sich über ein Single-Sign-On (SSO) mit ihren IServ-Accounts bei aula anzumelden.
