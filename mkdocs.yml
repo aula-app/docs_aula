@@ -1,7 +1,7 @@
 site_name: Willkommen bei aula!
 site_url: https://docs.aula.de
 site_author: Leonard Haas
-site_description: Documentation for aula 2025
+site_description: Documentation for aula 2026
 
 theme:
   logo: assets/logo.png
@@ -59,6 +59,7 @@ nav:
   - boxen_menu.md
   - Administrationsbereich.md
   - Konfigurationen.md
+  - sso_docs.md
 
 extra_css:
   - stylesheets/extra.css
