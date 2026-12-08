@@ -1,0 +1,904 @@
+
+<!doctype html>
+<html lang="de" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for aula 2026">
+      
+      
+        <meta name="author" content="Leonard Haas">
+      
+      
+        <link rel="canonical" href="https://docs.aula.de/sso_docs/">
+      
+      
+        <link rel="prev" href="../Konfigurationen/">
+      
+      
+      
+      <link rel="icon" href="../assets/logo.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.18">
+    
+    
+      
+        <title>Single Sign On mit Eduplaces - Willkommen bei aula!</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#single-sign-on-mit-eduplaces" class="md-skip">
+          Zum Inhalt
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Kopfzeile">
+    <a href=".." title="Willkommen bei aula!" class="md-header__button md-logo" aria-label="Willkommen bei aula!" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Willkommen bei aula!
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Single Sign On mit Eduplaces
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7M9 21v-1h6v1a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1m3-17a5 5 0 0 0-5 5c0 2.05 1.23 3.81 3 4.58V16h4v-2.42c1.77-.77 3-2.53 3-4.58a5 5 0 0 0-5-5"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Suche" placeholder="Suche" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Suche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Zurücksetzen" aria-label="Zurücksetzen" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Suche wird initialisiert
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Willkommen bei aula!" class="md-nav__button md-logo" aria-label="Willkommen bei aula!" data-md-component="logo">
+      
+  <img src="../assets/logo.png" alt="logo">
+
+    </a>
+    Willkommen bei aula!
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../loslegen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    🚀 Loslegen mit aula
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../erste_hilfe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    🆘 Erste Hilfe
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../benutzerverwaltung/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    👥 Benutzer*innenverwaltung
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../profil/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    🧍🏾 Profil
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../raeume/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    🎓 Räume
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phasen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    ❗ Phasen im Beteiligungsprozess
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ideen_menu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    💡 Ideen: Menü
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../boxen_menu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    🗃️ Menü: Boxen
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Administrationsbereich/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Administrationsbereich
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Konfigurationen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Konfigurationen
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Single Sign On mit Eduplaces
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Single Sign On mit Eduplaces
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#was-ist-eduplaces-und-was-hat-es-mit-aula-zu-tun" class="md-nav__link">
+    <span class="md-ellipsis">
+      Was ist Eduplaces und was hat es mit aula zu tun?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wie-funktioniert-die-verbindung-von-eduplaces-mit-aula" class="md-nav__link">
+    <span class="md-ellipsis">
+      Wie funktioniert die Verbindung von Eduplaces mit aula?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fall-1-aula-neu-einfuhren-als-iserv-schule-mit-eduplaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fall 1: aula neu einführen als IServ-Schule mit Eduplaces
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fall 1: aula neu einführen als IServ-Schule mit Eduplaces">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-bevor-ihr-loslegt" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1 Bevor ihr loslegt
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-aula-uber-den-appstore-einrichten" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.2 aula über den Appstore einrichten
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fall-2-aula-und-iserv-mit-eduplaces-verbinden" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fall 2: aula und IServ mit Eduplaces verbinden
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fall 2: aula und IServ mit Eduplaces verbinden">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-als-admin-bei-aula-anmelden" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Als Admin bei aula anmelden
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-mit-dem-identitatsprovider-verbinden" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Mit dem Identitätsprovider verbinden
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-aula-app-in-eduplaces-freischalten" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. aula-App in Eduplaces freischalten
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-raume-zuordnen" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Räume zuordnen
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Räume zuordnen">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#raume-und-gruppen-zusammenfuhren" class="md-nav__link">
+    <span class="md-ellipsis">
+      Räume und Gruppen zusammenführen
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-zuordnungen-bestatigen" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Zuordnungen bestätigen
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-personen-zuordnen" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Personen zuordnen
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-zuordnung-ubernehmen" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Zuordnung übernehmen
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8-aula-uber-eduplaces-freischalten" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. aula über Eduplaces freischalten
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#nach-der-konfiguration-mit-sso-von-eduplaces-anmelden" class="md-nav__link">
+    <span class="md-ellipsis">
+      Nach der Konfiguration: Mit SSO von Eduplaces anmelden
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deaktivierung-sso" class="md-nav__link">
+    <span class="md-ellipsis">
+      Deaktivierung SSO
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="single-sign-on-mit-eduplaces">Single Sign On mit Eduplaces</h1>
+<h2 id="was-ist-eduplaces-und-was-hat-es-mit-aula-zu-tun">Was ist Eduplaces und was hat es mit aula zu tun?</h2>
+<p>Eduplaces ist eine Plattform, über die IServ-Schulen zusätzliche Anwendungen (Apps) nutzen können. Dazu gehört auch aula. Das ermöglicht Nutzerinnen und Nutzern von Schulen, die bereits IServ nutzen, sich über ein Single-Sign-On (SSO) mit ihren IServ-Accounts bei aula anzumelden.</p>
+<h2 id="wie-funktioniert-die-verbindung-von-eduplaces-mit-aula">Wie funktioniert die Verbindung von Eduplaces mit aula?</h2>
+<p>Eine Schritt-für-Schritt-Anleitung für die Nutzung von Apps (aula ist dort als App gelistet) findet ihr hier: <a href="https://pluto.eduplaces.de/hilfe/">https://pluto.eduplaces.de/hilfe/</a></p>
+<p>Grundsätzlich gibt es zwei Fälle, die sich darin unterscheiden, wie Eduplaces/IServ mit aula verbunden wird.
+Welcher Fall trifft auf deine Schule zu?</p>
+<p><strong>Fall 1</strong>: Deine Schule nutzt bereits IServ und möchte <strong>aula neu einführen</strong>.
+→ Folge der <a href="#fall-1">Anleitung für IServ → aula</a></p>
+<p><strong>Fall 2</strong>: Deine Schule <strong>nutzt bereits aula und IServ/Eduplaces</strong> und ihr wollt eine Verbindung einrichten.
+→ Folge der <a href="#fall-2">Anleitung für aula → IServ</a></p>
+<p><a id="fall-1"></a></p>
+<h2 id="fall-1-aula-neu-einfuhren-als-iserv-schule-mit-eduplaces">Fall 1: aula neu einführen als IServ-Schule mit Eduplaces</h2>
+<h3 id="11-bevor-ihr-loslegt">1.1 Bevor ihr loslegt</h3>
+<p>aula ist mehr als eine App, die man einfach installiert.
+Damit deine Schule aula nutzen kann, müssen zunächst einige organisatorische und inhaltliche Voraussetzungen geschaffen werden.</p>
+<p>aula ist ein Beteiligungskonzept, das digitale und analoge Elemente miteinander verbindet. Dazu gehört zum Beispiel ein Beteiligungsvertrag, der festlegt, worüber an deiner Schule mit aula abgestimmt werden kann und wie der Beteiligungsprozess funktioniert.</p>
+<p>Informiere dich deshalb vor der technischen Einrichtung über die notwendigen Schritte zur Einführung von aula:</p>
+<ul>
+<li><a href="https://www.aula.de/was-ist-aula/beteiligung-mit-aula/">Wie funktioniert die Beteiligung mit aula?</a></li>
+<li><a href="https://www.aula.de/aula-umsetzen/wie-fuehre-ich-aula-ein/">Wie führe ich aula an meiner Schule ein?</a></li>
+</ul>
+<p>Erst wenn die Voraussetzungen für die Einführung geschaffen sind und ihr Kunde für den technischen Service bei aula seid, wird der Zugang über Eduplaces bereitgestellt.</p>
+<p><a id="technisches-einrichten"></a></p>
+<h3 id="12-aula-uber-den-appstore-einrichten">1.2 aula über den Appstore einrichten</h3>
+<p><strong>Achtung:</strong> Ab jetzt solltet ihr euer Browserfenster während der Einrichtung nicht aktualisieren oder schließen. </p>
+<p><strong>Hinweis zu <a href="https://docs.aula.de/benutzerverwaltung/#rollen-in-der-aula-software">Rollen</a>:</strong> 
+- Benutzer, die in IServ "Schüler" sind, erhalten auf aula die Rolle "Nutzer<em>in"
+- Benutzer, die in IServ "Lehrer" sind, erhalten auf aula die Rolle "Super-Moderator</em>in ohne Stimmrecht"
+- Die Rolle von Benutzern lässt sich individuell anpassen. Nutzerinnen können in ausgewählten Raumen die Rolle "Moderator" erhalten.
+- Nur die Person, die die Einrichtung von aula mit IServ/Eduplaces durchführt, ist direkt als Admin gelistet. Ihr könnt weiteren Personen die Rolle "Admin" geben. </p>
+<p><strong>Los geht's:</strong></p>
+<ol>
+<li>Stellt sicher, dass ihr die Einrichtungsschritte mit dem Account durchführt, den ihr vom aula-Team bestätigt bekommen habt. Dieser Account muss Admin-Rechte auf Eduplaces sowie auf aula haben.</li>
+<li>Ihr findet die aula-App im Eduplaces-App-Store über die Suchleiste, indem ihr „aula“ eingebt.</li>
+<li>Klickt auf den Stern-Button „App einrichten“. <em>Wenn du den Button „Jetzt ausprobieren“ siehst, ignoriere ihn und klicke stattdessen auf den Stern-Button daneben.</em></li>
+<li>Ihr gelangt zu einer Übersicht mit den beiden Optionen „App freischalten“ und „Gruppen übertragen“.</li>
+<li>Klickt auf „Gruppen übertragen“, um eure IServ-Daten dauerhaft mit aula zu synchronisieren.<ul>
+<li>Auf dieser Basis entstehen in aula <a href="https://docs.aula.de/raeume/">Räume</a>. <strong>Hinweis:</strong> Wenn ihr IServ nutzt, läuft die Raumverwaltung ausschließlich über IServ und nicht über aula.</li>
+</ul>
+</li>
+<li>Anschließend könnt ihr auswählen, ob ihr „Ausgewählte Gruppen“ von IServ übertragen wollt oder die „Ganze Schule“. Wir empfehlen, hier mit „Ausgewählte Gruppen“ zu arbeiten.</li>
+<li>In dieser Ansicht könnt ihr mit der Maus oder über die Suchleiste die Gruppen auswählen, die ihr synchronisieren wollt.</li>
+<li>Bestätigt eure Eingabe.</li>
+<li>In der Übersicht seht ihr nun, welche Gruppen übertragen werden und wer Zugriff auf die App hat. Der Zugriff sollte zunächst nur für den Admin möglich sein, sodass im Feld unter „Wer hat Zugriff?“ „Für Dich freigeschaltet“ angezeigt werden sollte.</li>
+<li>Ihr könnt aula nun durch den Eduplaces-App-Store öffnen und euch einloggen. Alternativ könnt ihr aula auf <a href="https://neu.aula.de">https://neu.aula.de</a> öffnen.</li>
+<li>Sobald der Zeitpunkt für euch richtig ist, könnt ihr die aula-App über Eduplaces für alle freischalten. </li>
+<li>Bis hierhin ist für den Login die Eingabe des Instanzcodes notwendig. Das soll verhindern, dass sich Personen, die den Instanzcode nicht haben, einloggen können. Bitte gebt dem aula-Team Bescheid, sobald ihr den Login für alle (bzw. alle Ausgewählten) ohne Instanzcode ermöglichen möchtet. Es reicht dann, den Schulnamen einzugeben.  </li>
+</ol>
+<p><a id="fall-2"></a></p>
+<h2 id="fall-2-aula-und-iserv-mit-eduplaces-verbinden">Fall 2: aula und IServ mit Eduplaces verbinden</h2>
+<p>Ist eure Schule bereits sowohl bei <strong>aula</strong> als auch bei <strong>IServ</strong> registriert, könnt ihr eure Schulstruktur aus IServ über <strong>Eduplaces</strong> in der aula-App abbilden. Gruppen aus Eduplaces werden auf aula zu Räumen.</p>
+<p>Dadurch könnt ihr:</p>
+<ul>
+<li>euch mit euren <strong>IServ-Zugangsdaten</strong> bei aula anmelden</li>
+<li>eure <strong>IServ-Gruppen</strong> zur Verwaltung der Räume in aula verwenden</li>
+</ul>
+<p><strong>Wichtiger Hinweis:</strong> Ihr wählt in den folgenden Schritten aus, welche Gruppen und Personen zu aula übertragen werden sollen. Ihr solltet <strong>vor diesem Schritt sicher sein, welche Gruppen auf aula zu Räumen werden</strong> sollen. Ihr habt auf aula archivierte Räume? Dann nennt sie am besten jetzt z.B. "Archiv Stufe 12" usw.</p>
+<p>Ggf. solltet ihr in IServ weitere Gruppen erstellen, wenn ihr bereits wisst, dass sie auf aula zu Räumen werden sollen. Beachtet dabei, dass die Zuordnung von Personen zu Gruppen in IServ manchmal ein paar Minuten dauern kann. </p>
+<p><strong>Hinweis zu <a href="https://docs.aula.de/benutzerverwaltung/#rollen-in-der-aula-software">Rollen</a>:</strong> 
+- Benutzer, die in IServ "Schüler" sind, erhalten auf aula die Rolle "Nutzer<em>in"
+- Benutzer, die in IServ "Lehrer" sind, erhalten auf aula die Rolle "Super-Moderator</em>in ohne Stimmrecht"
+- Die Rolle von Benutzern lässt sich individuell anpassen. Nutzerinnen können in ausgewählten Raumen die Rolle "Moderator" erhalten.
+- Nur die Person, die die Einrichtung von aula mit IServ/Eduplaces durchführt, ist direkt als Admin gelistet. Ihr könnt weiteren Personen die Rolle "Admin" geben. </p>
+<h3 id="1-als-admin-bei-aula-anmelden">1. Als Admin bei aula anmelden</h3>
+<p>Öffnet die aula-Login-Seite und meldet euch mit eurem Admin-Zugang an.</p>
+<h3 id="2-mit-dem-identitatsprovider-verbinden">2. Mit dem Identitätsprovider verbinden</h3>
+<p>Öffnet in aula das Menü und wählt <strong>„Konfiguration“</strong> aus. Klickt im Feld <strong>„Mit Identitätsanbieter verbinden“</strong> auf <strong>„Verbinden“</strong> und wählt eure Schule aus.</p>
+<p><strong>Achtung:</strong> Ab jetzt solltet ihr euer Browserfenster nicht mehr aktualisieren oder schließen. </p>
+<h3 id="3-aula-app-in-eduplaces-freischalten">3. aula-App in Eduplaces freischalten</h3>
+<p>Ist die aula-App in Eduplaces noch nicht eingerichtet, erscheint ein Hinweis, über den ihr die App direkt freischalten könnt:</p>
+<ol>
+<li>Klickt auf <strong>„App freischalten“</strong>.</li>
+<li>Wählt <strong>„Gruppen übertragen“</strong> und klickt auf <strong>„Loslegen“</strong>.</li>
+<li>Wählt <strong>„Ausgewählte Gruppen“</strong> und klickt auf <strong>„Weiter“</strong>.</li>
+<li>Wählt die Gruppen aus, die auf aula zu Räumen werden sollen, und klickt auf <strong>„Weiter“</strong>.</li>
+<li>Prüft in der Übersicht, wer Zugriff hat und welche Gruppen übertragen werden, und klickt auf <strong>„Einstellungen übernehmen“</strong>.</li>
+<li>Wählt erneut eure Schule aus.</li>
+</ol>
+<p>Ist die App bereits eingerichtet, entfällt dieser Schritt (siehe auch <a href="#technisches-einrichten">1.2 Technisches Einrichten</a>).</p>
+<p>Anschließend öffnet sich die Zusammenführung. Sie besteht aus zwei Schritten: <strong>„Räume“</strong> und <strong>„Personen“</strong>.</p>
+<p><strong>Wichtig:</strong> Beim Zusammenführen solltest du darauf achten, deinen Browser nicht zu schließen, da dies zum Verlust des aktuellen Verlaufs führen würde.</p>
+<h3 id="4-raume-zuordnen">4. Räume zuordnen</h3>
+<p>In der Tabelle werden die Gruppen und Räume aus aula und Eduplaces gegenübergestellt:</p>
+<ul>
+<li><strong>Linke Spalte:</strong> Räume aus aula</li>
+<li><strong>Mittlere Spalte:</strong> Gruppen bzw. Räume aus Eduplaces</li>
+<li><strong>Rechte Spalte:</strong> zusammengeführte Räume</li>
+</ul>
+<p>Die Farben helfen euch dabei, die Zuordnung schnell zu erkennen:</p>
+<ul>
+<li>🔵 <strong>Blau:</strong> Gruppen aus Eduplaces/IServ</li>
+<li>⚪️ <strong>Grau:</strong> Räume aus aula</li>
+<li>🟢 <strong>Grün:</strong> Räume, die bereits miteinander verknüpft wurden</li>
+</ul>
+<h4 id="raume-und-gruppen-zusammenfuhren">Räume und Gruppen zusammenführen</h4>
+<p>Ihr könnt die Gruppen und Räume per <strong>Drag-and-drop</strong> miteinander verknüpfen.</p>
+<p>Zusätzlich schlägt aula automatisch Zuordnungen vor. Diese Vorschläge werden durch <strong>gestrichelte Linien</strong> dargestellt und basieren auf einer Wahrscheinlichkeitsberechnung.</p>
+<p>Ihr könnt jeden Vorschlag:</p>
+<ul>
+<li><strong>bestätigen</strong>, wenn die Zuordnung korrekt ist, oder</li>
+<li><strong>trennen</strong>, wenn die Gruppen bzw. Räume nicht zusammengehören.</li>
+</ul>
+<p>Eine bestehende Verbindung löst ihr mit einem Klick auf das <strong>Trennen-Symbol</strong>. Fahrt ihr mit der Maus über einen Raum, seht ihr, welche Personen sich darin befinden.</p>
+<h3 id="5-zuordnungen-bestatigen">5. Zuordnungen bestätigen</h3>
+<p>Wenn alle Räume korrekt zugeordnet sind, klickt auf <strong>„Weiter“</strong>, um zur Ansicht <strong>„Personen“</strong> zu gelangen.</p>
+<p><strong>Hinweis:</strong> Es ist nicht notwendig, dass für alle Räume Zuordnungen bestehen. Ihr könnt auch im Nachhinein "alte" aula-Räume löschen oder archivieren. </p>
+<h3 id="6-personen-zuordnen">6. Personen zuordnen</h3>
+<p>In der Ansicht <strong>„Personen“</strong> werden die Nutzerinnen und Nutzer aus beiden Systemen gegenübergestellt und miteinander verknüpft. Die Ansicht ist nach Räumen gegliedert. Wir empfehlen, die Räume einzeln auszuwählen, damit die Zuordnung übersichtlich bleibt.</p>
+<p>Die Zuordnung funktioniert ähnlich wie bei den Gruppen und Räumen:</p>
+<ul>
+<li>Unser System schlägt passende Nutzerinnen und Nutzer vor.</li>
+<li>Ihr könnt vorgeschlagene Zuordnungen bestätigen oder wieder trennen.</li>
+<li>Nicht automatisch erkannte Personen ordnet ihr per <strong>Drag-and-drop</strong> manuell zu.</li>
+</ul>
+<p>Über die Ansicht <strong>„Status“</strong> seht ihr sofort, welche Personen noch nicht zugeordnet sind.</p>
+<p>Die Farben bedeuten:</p>
+<ul>
+<li>🟢 <strong>Grün:</strong> Die Zuordnung ist in Ordnung.</li>
+<li>🔴 <strong>Rot:</strong> Für diesen aula-Nutzer wurde kein entsprechender Nutzer in Eduplaces gefunden.</li>
+<li>🟡 <strong>Gelb:</strong> Eine neue Person, die aus IServ zu aula hinzukommt.</li>
+</ul>
+<p><strong>Wichtig:</strong> Nutzer, die nur in der "aula-Spalte" gelistet sind, sind nicht mit ihrem IServ/Eduplaces-Konto verknüpft. Sobald sie versuchen, sich über Eduplaces in aula anzumelden, werden sie gefragt, ob sie eine Verknüpfung zu einem bestehenden aula-Konto erstellen möchten. Nach dem Eingeben ihrer aula-Logindaten können sie die Kontos selbst verknüpfen. </p>
+<h3 id="7-zuordnung-ubernehmen">7. Zuordnung übernehmen</h3>
+<p>Klickt auf <strong>„Zuordnung übernehmen“</strong> und bestätigt die Sicherheitsabfrage. Die Zusammenführung kann einen Moment dauern. Anschließend zeigt euch eine Übersicht, wie viele Accounts verknüpft wurden und wie viele noch nicht.</p>
+<h3 id="8-aula-uber-eduplaces-freischalten">8. aula über Eduplaces freischalten</h3>
+<p>Bisher ist aula auf Eduplaces nur für dich als Admin freigeschaltet. Zu einem von dir oder euch gewählten Zeitpunkt kannst du die App innerhalb von Eduplaces in den App-Einstellungen für alle oder für ausgewählte Gruppen freischalten. </p>
+<h2 id="nach-der-konfiguration-mit-sso-von-eduplaces-anmelden">Nach der Konfiguration: Mit SSO von Eduplaces anmelden</h2>
+<ol>
+<li>Öffne die aula-Anmeldeseite unter <a href="https://neu.aula.de">neu.aula.de</a> und klicke dort auf „Mit Eduplaces anmelden“.</li>
+<li>Du wirst zu Eduplaces weitergeleitet. Dort kannst du deine Schule auswählen.</li>
+<li>Gib bitte deine Eduplaces-/IServ-Anmeldedaten ein, um dich über Eduplaces bei aula anzumelden.</li>
+</ol>
+<p>Danach wirst du wieder zu aula weitergeleitet und bist angemeldet.</p>
+<h2 id="deaktivierung-sso">Deaktivierung SSO</h2>
+<p>Falls du das SSO (Eduplaces-Integration) deaktivieren oder eine fehlerhafte Zusammenführung rückgängig machen müsst, wende dich bitte an <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#97;&#117;&#108;&#97;&#46;&#100;&#101;">&#105;&#110;&#102;&#111;&#64;&#97;&#117;&#108;&#97;&#46;&#100;&#101;</a>. Wir helfen dir dann individuell weiter.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Zurück zum Seitenanfang
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 aula gGmbH
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["navigation.tracking", "navigation.sections", "navigation.instant", "toc.integrate", "navigation.path", "navigation.top", "search-suggest", "search-highlight"], "search": "../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "In Zwischenablage kopiert", "clipboard.copy": "In Zwischenablage kopieren", "search.result.more.one": "1 weiteres Suchergebnis auf dieser Seite", "search.result.more.other": "# weitere Suchergebnisse auf dieser Seite", "search.result.none": "Keine Suchergebnisse", "search.result.one": "1 Suchergebnis", "search.result.other": "# Suchergebnisse", "search.result.placeholder": "Suchbegriff eingeben", "search.result.term.missing": "Es fehlt", "select.version": "Version ausw\u00e4hlen"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.92b07e13.min.js"></script>
+      
+    
+  </body>
+</html>
