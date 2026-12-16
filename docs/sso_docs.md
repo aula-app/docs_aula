@@ -72,9 +72,11 @@ Dadurch könnt ihr:
 * euch mit euren **IServ-Zugangsdaten** bei aula anmelden
 * eure **IServ-Gruppen** zur Verwaltung der Räume in aula verwenden
 
-**Wichtiger Hinweis:** Ihr wählt in den folgenden Schritten aus, welche Gruppen und Personen zu aula übertragen werden sollen. Ihr solltet **vor diesem Schritt sicher sein, welche Gruppen auf aula zu Räumen werden** sollen. Ihr habt auf aula archivierte Räume? Dann nennt sie am besten jetzt z.B. "Archiv Stufe 12" usw.
+**Wichtige Hinweise:** Ihr wählt in den folgenden Schritten aus, welche Gruppen und Personen zu aula übertragen werden sollen. Ihr solltet **vor diesem Schritt sicher sein, welche Gruppen auf aula zu Räumen werden** sollen. Ihr habt auf aula archivierte Räume? Dann nennt sie am besten jetzt z.B. "Archiv Stufe 12" usw.
 
 Ggf. solltet ihr in IServ weitere Gruppen erstellen, wenn ihr bereits wisst, dass sie auf aula zu Räumen werden sollen. Beachtet dabei, dass die Zuordnung von Personen zu Gruppen in IServ manchmal ein paar Minuten dauern kann. 
+
+Außerdem sollte ihr darauf achten, dass alle Nutzer*innen, die nicht mehr an der Schule sind archiviert sind.
 
 **Hinweis zu [Rollen](https://docs.aula.de/benutzerverwaltung/#rollen-in-der-aula-software):** 
 - Benutzer, die in IServ "Schüler" sind, erhalten auf aula die Rolle "Nutzer*in"
